@@ -8,13 +8,13 @@
 
 Summary:	Cartographic projection software
 Name:		proj
-Version:	9.9.0
+Version:	9.9.1
 Release:	1
 License:	MIT
 Group:		Sciences/Geosciences
 Url:		https://proj.org/
 Source0:	https://download.osgeo.org/%{name}/%{name}-%{version}.tar.gz
-Source1:	https://download.osgeo.org/%{name}/%{name}-data-1.24.tar.gz
+Source1:	https://download.osgeo.org/%{name}/%{name}-data-1.26.tar.gz
 BuildRequires:	cmake
 BuildRequires:	ninja
 BuildRequires:	sqlite-tools
@@ -146,6 +146,8 @@ Supplements:  proj\
 %data_subpkg -c br -n Brasil
 %data_subpkg -c ca -n Canada
 %data_subpkg -c ch -n Switzerland
+%data_subpkg -c co -n Colombia
+%data_subpkg -c cy -n Cyprus
 %data_subpkg -c de -n Germany
 %data_subpkg -c dk -n Denmark -e DK
 %data_subpkg -c es -n Spain
