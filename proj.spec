@@ -80,6 +80,7 @@ Proj arch independent data files.
 %{_datadir}/%{name}/lv_lgia_README.txt
 %{_datadir}/%{name}/lv_lgia_lks92to2020.tif
 %{_datadir}/%{name}/lv_lgia_lv14.tif
+%{_datadir}/%{name}/lv_lgia_LV14_2020.tif
 
 #-------------------------------------------------------------------------
 
